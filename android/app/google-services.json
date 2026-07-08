@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "228394692711",
+    "project_id": "bloodbeacon-cfa78",
+    "storage_bucket": "bloodbeacon-cfa78.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228394692711:android:3b8e7f1654e93ff35c64c2",
+        "android_client_info": {
+          "package_name": "com.bloodbeacon.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1aBH9igzBuKsRnZEcoZHYCv8S4HgAGCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
